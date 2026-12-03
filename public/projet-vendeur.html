@@ -899,6 +899,30 @@ body.seller-modal-open{overflow:hidden}
 @media(max-width:600px){.hero{padding-bottom:70px!important}.hero-estimation-cta{display:flex;width:100%;box-sizing:border-box;margin:4px 0 14px;padding:15px 14px;font-size:14px}.hero .seller-return-link{margin-bottom:13px!important}.hero .badges{gap:10px}}
 @media(prefers-reduced-motion:reduce){.hero-estimation-cta{transition:none}}
 </style>
+
+<style id="jml-home-layout-v2">
+.jml-home-steps{max-width:1160px;margin:-42px auto 0;padding:27px 30px 25px;border-radius:22px;background:#fffdf8;border:1px solid #e3dac9;box-shadow:0 16px 42px rgba(13,43,34,.10)}
+.jml-home-steps .estimation-story-head{align-items:center;margin-bottom:20px}
+.jml-home-steps .estimation-story-head h2{font-size:clamp(27px,3vw,35px)}
+.jml-home-steps .estimation-story-note{max-width:270px;flex:0 0 270px}
+.jml-home-step-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.jml-home-step{display:flex;align-items:flex-start;gap:13px;min-width:0;padding:17px 16px;border:1px solid #e8e0d2;border-radius:15px;background:#fff}
+.jml-home-step-number{display:grid;place-items:center;flex:0 0 37px;height:37px;border-radius:12px;background:#173b31;color:#e9c677;font-size:12px;font-weight:900;letter-spacing:.04em}
+.jml-home-step h3{margin:1px 0 5px;color:#173b31;font:700 17px/1.2 Georgia,"Times New Roman",serif}
+.jml-home-step p{margin:0;color:#69736d;font-size:11px;line-height:1.5}
+.jml-home-proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px;padding:14px 0;border-top:1px solid #e8e0d2;border-bottom:1px solid #e8e0d2}
+.jml-home-proof>div{display:flex;align-items:center;gap:9px;min-width:0}
+.jml-home-proof-icon{display:grid;place-items:center;flex:0 0 27px;height:27px;border-radius:50%;background:#f3ead7;color:#9b742d;font-weight:900}
+.jml-home-proof b,.jml-home-proof small{display:block}
+.jml-home-proof b{color:#173b31;font-size:11px}
+.jml-home-proof small{margin-top:2px;color:#747b75;font-size:9.5px}
+.jml-home-bottom-cta{display:flex;align-items:center;justify-content:center;gap:12px;width:max-content;max-width:100%;margin:16px auto 0;padding:12px 19px;border-radius:10px;background:#173b31;color:#fff;text-decoration:none;font-size:12px;font-weight:800;box-shadow:0 6px 15px rgba(23,59,49,.16);transition:background .18s ease,transform .18s ease}
+.jml-home-bottom-cta:hover{background:#0e2d25;transform:translateY(-1px)}
+.jml-home-bottom-cta span{color:#e9c677;font-size:18px;line-height:1}
+@media(max-width:850px){.jml-home-steps{margin:-32px 14px 0;padding:23px 20px}.jml-home-steps .estimation-story-head{display:block}.jml-home-steps .estimation-story-note{max-width:none;margin-top:12px}.jml-home-step-grid{grid-template-columns:1fr}.jml-home-step{padding:14px}.jml-home-proof{gap:9px}}
+@media(max-width:560px){.jml-home-steps{margin:-25px 10px 0;padding:21px 16px;border-radius:18px}.jml-home-proof{grid-template-columns:1fr;gap:11px;padding:13px 0}.jml-home-proof small{font-size:10px}.jml-home-bottom-cta{width:100%;box-sizing:border-box;padding:14px 12px}.hero-estimation-cta{margin-top:4px}}
+@media(prefers-reduced-motion:reduce){.jml-home-bottom-cta{transition:none}}
+</style>
 </head>
 <body>
 <header class="hero">
@@ -916,50 +940,35 @@ body.seller-modal-open{overflow:hidden}
     </div>
   </div>
 </header>
-<section class="estimation-story" aria-labelledby="estimation-story-title">
+<section class="estimation-story jml-home-steps" aria-labelledby="estimation-story-title">
   <div class="estimation-story-head">
     <div>
-      <div class="estimation-story-kicker">COMMENT ÇA FONCTIONNE ?</div>
-      <h2 id="estimation-story-title">Votre estimation, étape par étape.</h2>
-      <p>Un parcours simple : vous commencez avec quelques informations, puis votre dossier s’enrichit si vous souhaitez aller plus loin.</p>
+      <div class="estimation-story-kicker">VOTRE PROJET, EN TOUTE SIMPLICITÉ</div>
+      <h2 id="estimation-story-title">Votre estimation en 3 étapes</h2>
+      <p>Un premier repère gratuit pour comprendre la valeur de votre bien dans les Ardennes, sans engagement.</p>
     </div>
-    <div class="estimation-story-note"><strong>Votre premier repère n’est pas une promesse de prix.</strong><span>Il sert de point de départ avant d’affiner les caractéristiques de votre bien.</span></div>
+    <div class="estimation-story-note"><strong>Vous gardez le contrôle.</strong><span>Vous choisissez si vous souhaitez compléter votre dossier et créer votre espace vendeur.</span></div>
   </div>
-  <div class="estimation-story-grid">
-    <article class="estimation-step">
-      <div class="estimation-step-number">1</div>
-      <div class="estimation-step-media"><img src="/assets/file_00000000cc3c82108720c49a89c354ca.png" alt="" loading="lazy"></div>
-      <h3>Vous renseignez votre bien</h3>
-      <p>Adresse du bien, type, surface et nombre de pièces : juste ce qu’il faut pour commencer.</p>
+  <div class="jml-home-step-grid">
+    <article class="jml-home-step">
+      <span class="jml-home-step-number">01</span>
+      <div><h3>Décrivez votre bien</h3><p>Indiquez son adresse et quelques caractéristiques essentielles.</p></div>
     </article>
-    <div class="estimation-arrow" aria-hidden="true">→</div>
-    <article class="estimation-step">
-      <div class="estimation-step-number">2</div>
-      <div class="estimation-step-media"><img src="/assets/file_00000000edbc81f4aca7ae6a8ec3be71.png" alt="" loading="lazy"></div>
-      <h3>Notre Agent analyse le marché</h3>
-      <p>Les ventes DVF et les comparables disponibles servent à construire votre premier repère local.</p>
+    <article class="jml-home-step">
+      <span class="jml-home-step-number">02</span>
+      <div><h3>Obtenez un premier repère</h3><p>Les ventes DVF et les données locales disponibles éclairent l'analyse.</p></div>
     </article>
-    <div class="estimation-arrow" aria-hidden="true">→</div>
-    <article class="estimation-step">
-      <div class="estimation-step-number">3</div>
-      <div class="estimation-step-media"><img src="/assets/file_000000006f4081f4a4d798314e79a51a.png" alt="" loading="lazy"></div>
-      <h3>Vous découvrez votre premier repère</h3>
-      <p>Le résultat vous donne un point de départ. Les données restent indicatives et peuvent être affinées.</p>
-    </article>
-    <div class="estimation-arrow" aria-hidden="true">→</div>
-    <article class="estimation-step">
-      <div class="estimation-step-number">4</div>
-      <div class="estimation-step-media"><img src="/assets/file_0000000081f08243a8a96c11c4f8d192.png" alt="" loading="lazy"></div>
-      <h3>Vous affinez dans votre espace vendeur</h3>
-      <p>DPE, état, travaux, garage, toiture et autres caractéristiques peuvent ensuite enrichir l’analyse.</p>
+    <article class="jml-home-step">
+      <span class="jml-home-step-number">03</span>
+      <div><h3>Affinez à votre rythme</h3><p>Complétez les informations dans votre espace vendeur si vous le souhaitez.</p></div>
     </article>
   </div>
-  <div class="estimation-story-trust">
-    <div><b>✓ Données officielles</b><span>Transactions DVF lorsqu’elles sont disponibles.</span></div>
-    <div><b>✓ Marché local</b><span>Analyse adaptée au secteur de votre bien.</span></div>
-    <div><b>✓ Sans engagement</b><span>Vous gardez la main sur la suite de votre projet.</span></div>
-    <a href="#form">Commencer mon estimation →</a>
+  <div class="jml-home-proof">
+    <div><span class="jml-home-proof-icon">✓</span><span><b>Gratuit</b><small>Premier repère sans frais</small></span></div>
+    <div><span class="jml-home-proof-icon">⌖</span><span><b>Local</b><small>Marché immobilier des Ardennes</small></span></div>
+    <div><span class="jml-home-proof-icon">↗</span><span><b>Sans engagement</b><small>Vous décidez de la suite</small></span></div>
   </div>
+  <a class="jml-home-bottom-cta" href="#form">Lancer mon estimation gratuite <span aria-hidden="true">→</span></a>
 </section>
 <div class="seller-modal-overlay" id="sellerModal" hidden><div class="seller-modal" role="dialog" aria-modal="true" aria-labelledby="sellerModalTitle"><button type="button" class="seller-modal-close" id="sellerModalClose" aria-label="Fermer">×</button><div class="seller-modal-intro" id="sellerModalTitle">
   <div class="seller-modal-kicker">VOTRE ESPACE VENDEUR</div>
